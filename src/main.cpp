@@ -1,7 +1,7 @@
 #include <iostream>
 #include <string>
 
-#include "project/graph.h"
+#include "../include/project/graph.h"
 
 int main() {
     Graph graph;
